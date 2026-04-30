@@ -8,8 +8,8 @@ var app = require('../app');
 var debug = require('debug')('1.6-lessontask2.5-dishes:server');
 var http = require('http');
 
-var db = require("../models");//added
-db.sequelize.sync({ force: false })//added
+// var db = require("../models");//added
+// db.sequelize.sync({ force: false })//added
 
 /**
  * Get port from environment and store in Express.

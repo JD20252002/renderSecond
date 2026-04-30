@@ -8,8 +8,8 @@ var logger = require('morgan');
 var indexRouter = require('./routes/index');
 var dishesRouter = require('./routes/dishes');
 
-// var db = require("./models");//added
-// db.sequelize.sync({ force: false })//added
+var db = require("./models");//added
+db.sequelize.sync({ force: false })//added
 
 var app = express();
 
