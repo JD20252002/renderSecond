@@ -11,7 +11,7 @@ router.get('/', async function(req, res, next) {
   let jsonDishes = JSON.stringify(dishes)  
   console.log(dishes[0].Name)
   // console.log(jsonDishes[0]+jsonDishes[1]+jsonDishes[2]+jsonDishes[3])
-  res.render('index', {dishes:dishes, title: 'These are the available dishes'});
+  res.render('dishes', {dishes:dishes, title: 'These are the available dishes'});
 });
 
 router.post('/', async (req, res, next) => {

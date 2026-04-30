@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= title %></h1>    
+    <button onclick="addDish()">Add dish</button>
+    <table>
+      <thead>
+      <tr>
+        <th>Dish name</th>
+        <th>Country</th>
+      </tr>
+      </thead>
+      
+      <tbody id="tbody">
+       
+      <% for(let i=0;dishes.length>i;i++){%>
+        <tr>
+          <td><%=dishes[i].Name%></td>
+          <td><%=dishes[i].Country%></td>  
+        </tr>
+      <%}%>
+      
+      <!-- <tbody id="tbody">
+       <tr>
+        <td></td>
+        <td></td>
+      </tr> -->
+      </tbody>
+    </table>    
+  </body>
+  <script src="/javascripts/requests.js"></script>
+</html>
