@@ -8,8 +8,7 @@
   "type": "commonjs",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js",
-    "test": "jest --watchAll"
+    "start": "node app.js"
   },
   "dependencies": {
     "cookie-parser": "~1.4.4",
